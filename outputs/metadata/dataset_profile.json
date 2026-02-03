@@ -1,0 +1,227 @@
+{
+    "num_rows": 1470,
+    "num_columns": 35,
+    "columns": {
+        "Age": {
+            "dtype": "int64",
+            "missing_percent": 0.0,
+            "unique_values": 43
+        },
+        "target": {
+            "dtype": "object",
+            "missing_percent": 0.0,
+            "unique_values": 2
+        },
+        "BusinessTravel": {
+            "dtype": "object",
+            "missing_percent": 0.0,
+            "unique_values": 3
+        },
+        "DailyRate": {
+            "dtype": "int64",
+            "missing_percent": 0.0,
+            "unique_values": 886
+        },
+        "Department": {
+            "dtype": "object",
+            "missing_percent": 0.0,
+            "unique_values": 3
+        },
+        "DistanceFromHome": {
+            "dtype": "int64",
+            "missing_percent": 0.0,
+            "unique_values": 29
+        },
+        "Education": {
+            "dtype": "int64",
+            "missing_percent": 0.0,
+            "unique_values": 5
+        },
+        "EducationField": {
+            "dtype": "object",
+            "missing_percent": 0.0,
+            "unique_values": 6
+        },
+        "EmployeeCount": {
+            "dtype": "int64",
+            "missing_percent": 0.0,
+            "unique_values": 1
+        },
+        "EmployeeNumber": {
+            "dtype": "int64",
+            "missing_percent": 0.0,
+            "unique_values": 1470
+        },
+        "EnvironmentSatisfaction": {
+            "dtype": "int64",
+            "missing_percent": 0.0,
+            "unique_values": 4
+        },
+        "Gender": {
+            "dtype": "object",
+            "missing_percent": 0.0,
+            "unique_values": 2
+        },
+        "HourlyRate": {
+            "dtype": "int64",
+            "missing_percent": 0.0,
+            "unique_values": 71
+        },
+        "JobInvolvement": {
+            "dtype": "int64",
+            "missing_percent": 0.0,
+            "unique_values": 4
+        },
+        "JobLevel": {
+            "dtype": "int64",
+            "missing_percent": 0.0,
+            "unique_values": 5
+        },
+        "JobRole": {
+            "dtype": "object",
+            "missing_percent": 0.0,
+            "unique_values": 9
+        },
+        "JobSatisfaction": {
+            "dtype": "int64",
+            "missing_percent": 0.0,
+            "unique_values": 4
+        },
+        "MaritalStatus": {
+            "dtype": "object",
+            "missing_percent": 0.0,
+            "unique_values": 3
+        },
+        "MonthlyIncome": {
+            "dtype": "int64",
+            "missing_percent": 0.0,
+            "unique_values": 1349
+        },
+        "MonthlyRate": {
+            "dtype": "int64",
+            "missing_percent": 0.0,
+            "unique_values": 1427
+        },
+        "NumCompaniesWorked": {
+            "dtype": "int64",
+            "missing_percent": 0.0,
+            "unique_values": 10
+        },
+        "Over18": {
+            "dtype": "object",
+            "missing_percent": 0.0,
+            "unique_values": 1
+        },
+        "OverTime": {
+            "dtype": "object",
+            "missing_percent": 0.0,
+            "unique_values": 2
+        },
+        "PercentSalaryHike": {
+            "dtype": "int64",
+            "missing_percent": 0.0,
+            "unique_values": 15
+        },
+        "PerformanceRating": {
+            "dtype": "int64",
+            "missing_percent": 0.0,
+            "unique_values": 2
+        },
+        "RelationshipSatisfaction": {
+            "dtype": "int64",
+            "missing_percent": 0.0,
+            "unique_values": 4
+        },
+        "StandardHours": {
+            "dtype": "int64",
+            "missing_percent": 0.0,
+            "unique_values": 1
+        },
+        "StockOptionLevel": {
+            "dtype": "int64",
+            "missing_percent": 0.0,
+            "unique_values": 4
+        },
+        "TotalWorkingYears": {
+            "dtype": "int64",
+            "missing_percent": 0.0,
+            "unique_values": 40
+        },
+        "TrainingTimesLastYear": {
+            "dtype": "int64",
+            "missing_percent": 0.0,
+            "unique_values": 7
+        },
+        "WorkLifeBalance": {
+            "dtype": "int64",
+            "missing_percent": 0.0,
+            "unique_values": 4
+        },
+        "YearsAtCompany": {
+            "dtype": "int64",
+            "missing_percent": 0.0,
+            "unique_values": 37
+        },
+        "YearsInCurrentRole": {
+            "dtype": "int64",
+            "missing_percent": 0.0,
+            "unique_values": 19
+        },
+        "YearsSinceLastPromotion": {
+            "dtype": "int64",
+            "missing_percent": 0.0,
+            "unique_values": 16
+        },
+        "YearsWithCurrManager": {
+            "dtype": "int64",
+            "missing_percent": 0.0,
+            "unique_values": 18
+        }
+    },
+    "categorical_features": [
+        "target",
+        "BusinessTravel",
+        "Department",
+        "EducationField",
+        "Gender",
+        "JobRole",
+        "MaritalStatus",
+        "Over18",
+        "OverTime"
+    ],
+    "numerical_features": [
+        "Age",
+        "DailyRate",
+        "DistanceFromHome",
+        "Education",
+        "EmployeeCount",
+        "EmployeeNumber",
+        "EnvironmentSatisfaction",
+        "HourlyRate",
+        "JobInvolvement",
+        "JobLevel",
+        "JobSatisfaction",
+        "MonthlyIncome",
+        "MonthlyRate",
+        "NumCompaniesWorked",
+        "PercentSalaryHike",
+        "PerformanceRating",
+        "RelationshipSatisfaction",
+        "StandardHours",
+        "StockOptionLevel",
+        "TotalWorkingYears",
+        "TrainingTimesLastYear",
+        "WorkLifeBalance",
+        "YearsAtCompany",
+        "YearsInCurrentRole",
+        "YearsSinceLastPromotion",
+        "YearsWithCurrManager"
+    ],
+    "target": {
+        "name": "target",
+        "class_distribution": {
+            "No": 0.839,
+            "Yes": 0.161
+        }
+    }
+}
