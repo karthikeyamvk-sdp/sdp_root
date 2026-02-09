@@ -1,0 +1,26 @@
+{
+    "imputation": {
+        "numerical": "mean",
+        "categorical": "most_frequent"
+    },
+    "encoding": {
+        "categorical": "one_hot"
+    },
+    "scaling": "standard",
+    "reasoning": {
+        "missing_values_detected": false,
+        "mixed_feature_types": true,
+        "high_cardinality_detected": [
+            "Age",
+            "DailyRate",
+            "MonthlyIncome",
+            "MonthlyRate",
+            "EmployeeNumber",
+            "EnvironmentSatisfaction",
+            "HourlyRate",
+            "JobLevel",
+            "PerformanceRating",
+            "TrainingTimesLastYear"
+        ]
+    }
+}
